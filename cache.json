@@ -24,7 +24,7 @@
       "isFork": false,
       "isPrivate": false,
       "isArchived": false,
-      "latestTag": "v0.4.0"
+      "latestTag": "v0.5.0"
     },
     {
       "name": "Portfolio",
@@ -227,7 +227,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-04T08:48:10Z",
+  "fetchedAt": "2026-12-04T17:35:38Z",
   "source": "rest",
   "count": 15
 }
