@@ -1,6 +1,19 @@
 {
   "repos": [
     {
+      "name": "CVPilot",
+      "description": "",
+      "language": "",
+      "topics": [],
+      "updatedAt": "2026-12-02T16:25:42Z",
+      "htmlUrl": "https://github.com/agniveshtm/CVPilot",
+      "homepageUrl": "",
+      "isFork": false,
+      "isPrivate": false,
+      "isArchived": false,
+      "latestTag": ""
+    },
+    {
       "name": "pkport",
       "description": "pkport is a CLI tool that scans for active development servers, shows their process details, and lets you kill them instantly—via an interactive picker or CLI flags.",
       "language": "Python",
@@ -214,7 +227,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-02T12:06:42Z",
+  "fetchedAt": "2026-12-04T08:48:10Z",
   "source": "rest",
-  "count": 14
+  "count": 15
 }
