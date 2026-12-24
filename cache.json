@@ -60,7 +60,7 @@
       "isFork": false,
       "isPrivate": false,
       "isArchived": false,
-      "latestTag": "v0.7.0"
+      "latestTag": "v0.7.1"
     },
     {
       "name": "todo-tui",
@@ -227,7 +227,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-24T09:41:44Z",
+  "fetchedAt": "2026-12-24T16:57:03Z",
   "source": "rest",
   "count": 15
 }
