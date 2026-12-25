@@ -1,6 +1,29 @@
 {
   "repos": [
     {
+      "name": "flux",
+      "description": "Flux - offline-first Windows desktop converter for images, video, audio and documents. Batch convert JPG/PNG/WebP/ICO/AVIF/GIF/HEIC, MP4/WebM/MKV/MOV/AVI, MP3/WAV/AIFF/Opus and Markdown/PDF/HTML/DOCX without sending a file anywhere.",
+      "language": "Python",
+      "topics": [
+        "image-converter",
+        "inno-setup",
+        "offline-first",
+        "pillow",
+        "pyinstaller",
+        "python",
+        "pywebview",
+        "tailwindcss",
+        "vue3"
+      ],
+      "updatedAt": "2026-12-25T05:45:38Z",
+      "htmlUrl": "https://github.com/agniveshtm/flux",
+      "homepageUrl": "https://agniveshtm.github.io/flux/",
+      "isFork": false,
+      "isPrivate": false,
+      "isArchived": false,
+      "latestTag": "v0.7.1"
+    },
+    {
       "name": "CVPilot",
       "description": "",
       "language": "",
@@ -38,29 +61,6 @@
       "isPrivate": false,
       "isArchived": false,
       "latestTag": ""
-    },
-    {
-      "name": "flux",
-      "description": "Flux — an offline-first desktop image converter (JPG/PNG/WebP) built with Python + pywebview and Vue 3, packaged as a Windows installer with in-app auto-updates.",
-      "language": "Python",
-      "topics": [
-        "image-converter",
-        "inno-setup",
-        "offline-first",
-        "pillow",
-        "pyinstaller",
-        "python",
-        "pywebview",
-        "tailwindcss",
-        "vue3"
-      ],
-      "updatedAt": "2026-11-11T13:38:36Z",
-      "htmlUrl": "https://github.com/agniveshtm/flux",
-      "homepageUrl": "https://agniveshtm.github.io/flux/",
-      "isFork": false,
-      "isPrivate": false,
-      "isArchived": false,
-      "latestTag": "v0.7.1"
     },
     {
       "name": "todo-tui",
@@ -227,7 +227,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-25T02:01:11Z",
+  "fetchedAt": "2026-12-25T09:43:49Z",
   "source": "rest",
   "count": 15
 }
