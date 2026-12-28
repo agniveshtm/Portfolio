@@ -5,7 +5,7 @@
       "description": "pkport is a CLI tool that scans for active development servers, shows their process details, and lets you kill them instantly—via an interactive picker or CLI flags.",
       "language": "Python",
       "topics": [],
-      "updatedAt": "2026-12-27T07:36:59Z",
+      "updatedAt": "2026-12-28T02:23:02Z",
       "htmlUrl": "https://github.com/agniveshtm/pkport",
       "homepageUrl": "https://agniveshtm.github.io/pkport/",
       "isFork": false,
@@ -227,7 +227,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-28T01:51:45Z",
+  "fetchedAt": "2026-12-28T09:07:14Z",
   "source": "rest",
   "count": 15
 }
