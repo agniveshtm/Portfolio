@@ -1,11 +1,41 @@
 {
   "repos": [
     {
+      "name": "pkvault",
+      "description": "A local CLI vault that stores API keys encrypted at rest and injects them into commands at runtime",
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2026-12-28T19:01:48Z",
+      "htmlUrl": "https://github.com/agniveshtm/pkvault",
+      "homepageUrl": "",
+      "isFork": false,
+      "isPrivate": false,
+      "isArchived": false,
+      "latestTag": ""
+    },
+    {
       "name": "pkport",
       "description": "pkport is a CLI tool that scans for active development servers, shows their process details, and lets you kill them instantly—via an interactive picker or CLI flags.",
       "language": "Python",
-      "topics": [],
-      "updatedAt": "2026-12-28T02:23:02Z",
+      "topics": [
+        "cli",
+        "click",
+        "cross-platform",
+        "dev-server",
+        "developer-tools",
+        "kill-process",
+        "linux",
+        "localhost",
+        "macos",
+        "port-management",
+        "port-scanner",
+        "process-manager",
+        "psutil",
+        "python",
+        "tui",
+        "windows"
+      ],
+      "updatedAt": "2026-12-28T12:23:24Z",
       "htmlUrl": "https://github.com/agniveshtm/pkport",
       "homepageUrl": "https://agniveshtm.github.io/pkport/",
       "isFork": false,
@@ -227,7 +257,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-28T09:07:14Z",
+  "fetchedAt": "2026-12-28T20:29:56Z",
   "source": "rest",
-  "count": 15
+  "count": 16
 }
