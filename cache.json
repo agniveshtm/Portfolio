@@ -21,7 +21,7 @@
       "isFork": false,
       "isPrivate": false,
       "isArchived": false,
-      "latestTag": "v0.7.1"
+      "latestTag": "v0.7.2"
     },
     {
       "name": "pkvault",
@@ -257,7 +257,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-30T16:43:29Z",
+  "fetchedAt": "2026-12-30T22:36:29Z",
   "source": "rest",
   "count": 16
 }
