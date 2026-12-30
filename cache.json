@@ -1,6 +1,29 @@
 {
   "repos": [
     {
+      "name": "flux",
+      "description": "Flux - offline-first Windows desktop converter for images, video, audio and documents. Batch convert JPG/PNG/WebP/ICO/AVIF/GIF/HEIC, MP4/WebM/MKV/MOV/AVI, MP3/WAV/AIFF/Opus and Markdown/PDF/HTML/DOCX without sending a file anywhere.",
+      "language": "Python",
+      "topics": [
+        "image-converter",
+        "inno-setup",
+        "offline-first",
+        "pillow",
+        "pyinstaller",
+        "python",
+        "pywebview",
+        "tailwindcss",
+        "vue3"
+      ],
+      "updatedAt": "2026-12-30T00:12:03Z",
+      "htmlUrl": "https://github.com/agniveshtm/flux",
+      "homepageUrl": "https://agniveshtm.github.io/flux/",
+      "isFork": false,
+      "isPrivate": false,
+      "isArchived": false,
+      "latestTag": "v0.7.1"
+    },
+    {
       "name": "pkvault",
       "description": "A local CLI vault that stores API keys encrypted at rest and injects them into commands at runtime",
       "language": "Python",
@@ -42,29 +65,6 @@
       "isPrivate": false,
       "isArchived": false,
       "latestTag": "v0.6.1"
-    },
-    {
-      "name": "flux",
-      "description": "Flux - offline-first Windows desktop converter for images, video, audio and documents. Batch convert JPG/PNG/WebP/ICO/AVIF/GIF/HEIC, MP4/WebM/MKV/MOV/AVI, MP3/WAV/AIFF/Opus and Markdown/PDF/HTML/DOCX without sending a file anywhere.",
-      "language": "Python",
-      "topics": [
-        "image-converter",
-        "inno-setup",
-        "offline-first",
-        "pillow",
-        "pyinstaller",
-        "python",
-        "pywebview",
-        "tailwindcss",
-        "vue3"
-      ],
-      "updatedAt": "2026-12-25T05:45:38Z",
-      "htmlUrl": "https://github.com/agniveshtm/flux",
-      "homepageUrl": "https://agniveshtm.github.io/flux/",
-      "isFork": false,
-      "isPrivate": false,
-      "isArchived": false,
-      "latestTag": "v0.7.1"
     },
     {
       "name": "CVPilot",
@@ -257,7 +257,7 @@
       "latestTag": ""
     }
   ],
-  "fetchedAt": "2026-12-29T19:28:09Z",
+  "fetchedAt": "2026-12-30T01:03:16Z",
   "source": "rest",
   "count": 16
 }
